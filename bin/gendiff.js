@@ -8,15 +8,20 @@ const help = `  Usage: gendiff [options]
 
   Options:
     -V, --version        output the version number
+    -f, --format <type>  output format
     -h, --help           display help for command`
 
 try {
-  const { values } = parseArgs({
+  const { values, positionals } = parseArgs({
+    allowPositionals: true,
     options: {
       help: { type: 'boolean', short: 'h' },
       version: { type: 'boolean', short: 'V' },
+      format: { type: 'string', short: 'f'},
     },
   });
+  
+  const [file1, file2] = positionals;
   
   if (values.help || command === 'help') {
     console.log(help);
