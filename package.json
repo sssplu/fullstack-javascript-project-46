@@ -13,12 +13,15 @@
   "license": "ISC",
   "author": "",
   "type": "module",
-  "main": "index.js",
+  "main": "src/genDiff.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "devDependencies": {
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0"
+  },
+  "bin": {
+    "gendiff": "bin/gendiff.js"
   }
 }
