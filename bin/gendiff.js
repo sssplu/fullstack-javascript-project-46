@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
-import { parseArgs } from 'node:util'
+import { parseArgs } from 'node:util';
+import genDiff from '../src/genDiff.js';
 
 const help = `  Usage: gendiff [options]
 
@@ -9,7 +10,7 @@ const help = `  Usage: gendiff [options]
   Options:
     -V, --version        output the version number
     -f, --format <type>  output format
-    -h, --help           display help for command`
+    -h, --help           display help for command`;
 
 try {
   const { values, positionals } = parseArgs({
@@ -23,11 +24,15 @@ try {
   
   const [file1, file2] = positionals;
   
-  if (values.help || command === 'help') {
+  if (values.help) {
     console.log(help);
   }
   else if (values.version) {
-    console.log('1.0.0');
+    console.log('v1.0.0');
+  }
+  else if (positionals.length === 2) {
+    const diff = genDiff(file1, file2);
+    console.log(diff);
   }
   else {
     throw new Error(help);
