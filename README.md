@@ -11,10 +11,10 @@
 
 - JavaScript
 
-## Минимальные требования 
+## Минимальные требования
 
-* Node.js (версия 24 или выше)
-* npm (версия 11 или выше)
+- Node.js (версия 24 или выше)
+- npm (версия 11 или выше)
 
 ## Поддерживаемые форматы файлов
 
@@ -23,14 +23,17 @@
 ## Установка
 
 <!-- Опишите установку: клонирование, зависимости, переменные окружения -->
+
 1. Клонируйте репозиторий и перейдите в него:
+
 ```bash
 git clone https://github.com/sssplu/fullstack-javascript-project-46.git
 cd fullstack-javascript-project-46
 ```
 
 2. Установите зависимости и свяжите пакет глобально:
-``` bash
+
+```bash
 npm ci
 npm link
 ```
@@ -38,13 +41,16 @@ npm link
 ## Использование
 
 <!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
-* [Вывод справки (`-h`, `--help`) и версии (`-V`, `--version`):](https://asciinema.org/a/9aY0OGV7t5wTIFdM)
+
+- [Вывод справки (`-h`, `--help`) и версии (`-V`, `--version`):](https://asciinema.org/a/9aY0OGV7t5wTIFdM)
+
 ```bash
 gendiff -h
 gendiff -V
 ```
 
-* [Сравнение двух файлов (укажите пути к файлам относительно текущей рабочей директории или абсолютные пути):](https://asciinema.org/a/JCN7Od3zNkqhjW93)
+- [Сравнение двух файлов (укажите пути к файлам относительно текущей рабочей директории или абсолютные пути):](https://asciinema.org/a/JCN7Od3zNkqhjW93)
+
 ```bash
 gendiff filepath1.json filepath2.json
 ```
@@ -52,7 +58,7 @@ gendiff filepath1.json filepath2.json
 ## Использование как библиотеки
 
 ```js
-import genDiff from '@hexlet/code';
+import genDiff from "@hexlet/code";
 
 const diff = genDiff(filepath1, filepath2);
 console.log(diff);
