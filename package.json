@@ -6,12 +6,15 @@
   "bugs": {
     "url": "https://github.com/sssplu/fullstack-javascript-project-46/issues"
   },
+  "license": "ISC",
+  "author": "",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/sssplu/fullstack-javascript-project-46.git"
   },
-  "license": "ISC",
-  "author": "",
+  "bin": {
+    "gendiff": "bin/gendiff.js"
+  },
   "type": "module",
   "main": "src/genDiff.js",
   "scripts": {
@@ -20,8 +23,5 @@
   "devDependencies": {
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0"
-  },
-  "bin": {
-    "gendiff": "bin/gendiff.js"
   }
 }
