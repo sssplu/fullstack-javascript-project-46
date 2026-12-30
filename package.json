@@ -21,6 +21,7 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "devDependencies": {
+    "lodash": "^4.18.1",
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0"
   }
